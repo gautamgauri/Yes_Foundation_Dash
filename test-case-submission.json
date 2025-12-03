@@ -1,0 +1,19 @@
+{
+  "facilitatorName": "Test Facilitator",
+  "dateOfInterview": "2025-12-03",
+  "locationCenter": "Test Location",
+  "beneficiaryName": "Test Beneficiary",
+  "age": 25,
+  "occupation": "Student",
+  "contactNumber": "1234567890",
+  "sochLowHighRelevance": true,
+  "sochQuote": "This is a test quote for SOCH section.",
+  "samajhSpecificRights": ["Right to Education", "Right to Information"],
+  "samajhExplanation": "The beneficiary demonstrated understanding of their rights through clear explanation.",
+  "samajhFacilitatorRating": "Fully Understood",
+  "samvaadActions": ["Follow-up visit scheduled", "Resource materials provided"],
+  "samvaadStory": "The beneficiary shared their experience and how the program has helped them understand their rights better.",
+  "facilitatorNote": "This is a test case submission to verify the system is working correctly.",
+  "confidenceLevel": "5",
+  "photoEvidence": null
+}

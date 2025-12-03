@@ -1,0 +1,5 @@
+{
+  "name": "Yes Foundation: Field Reporting Dashboard",
+  "description": "A dashboard for facilitators to document field case records and stories. The case record form is now integrated directly into the application. Backend data storage (e.g., Google Sheets) and 'Autocrat' automation for PDF generation and emailing are external configurations that require a server-side component (e.g., Google Apps Script Web App or a cloud function) for secure integration. This application provides the frontend interface.",
+  "requestFramePermissions": []
+}
